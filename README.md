@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://chalidade.github.io/#intro"><img src="intro.jpg" alt="Watch my intro film" width="720"></a>
+  <a href="https://chalidade.github.io/#intro"><img src="intro.jpg" alt="Watch my 32-second intro film" width="720"></a>
 </p>
 
 I build production web apps for global teams across EdTech, logistics and fintech, and I ship my own
@@ -30,8 +30,8 @@ signal is gone. Chat, calls and SOS between nearby phones with no internet, SIM 
 contacts reached end-to-end encrypted over Nostr, with no account and no phone number.
 
 <p>
-  <a href="https://play.google.com/store/apps/details?id=com.saling_jaga.app"><img src="https://img.shields.io/badge/Google_Play-Get_it_on-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play"></a>
-  <a href="https://apps.apple.com/us/app/covatom-offline-communication/id6838976163"><img src="https://img.shields.io/badge/App_Store-Download_on_the-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="Download on the App Store"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.saling_jaga.app"><img src="https://img.shields.io/badge/Get_it_on-Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play"></a>
+  <a href="https://apps.apple.com/us/app/covatom-offline-communication/id6838976163"><img src="https://img.shields.io/badge/Download_on_the-App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="Download on the App Store"></a>
 </p>
 
 - **Nearby, no signal:** Wi-Fi Aware first, then Wi-Fi Direct and Bluetooth multi-hop, switched automatically. LoRa (Meshtastic) for kilometres.
@@ -118,9 +118,6 @@ Also Playwright, Vitest, PHPUnit, Drizzle, Stripe, Nostr, Wi-Fi Aware and Blueto
   <img src="https://streak-stats.demolab.com/?user=chalidade&theme=github-dark-blue&hide_border=true" alt="GitHub streak">
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chalidade&theme=github-compact&hide_border=true&area=true" alt="Contribution graph" width="100%">
-</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chalidade/chalidade/output/github-snake-dark.svg">
