@@ -148,7 +148,9 @@ async function fetchLive() {
     allTime += r.user.contributionsCollection.contributionCalendar.totalContributions
   }
   const days = d.contributionsCollection.contributionCalendar.weeks.flatMap((w) => w.contributionDays)
-  const repos = d.repositories.nodes.filter((r) => r.name !== login && !r.isArchived)
+  // only repos that say what they are; data/profile.json can hide more
+  const hide = new Set(P.hideRepos || [])
+  const repos = d.repositories.nodes.filter((r) => r.name !== login && !r.isArchived && r.description && !hide.has(r.name))
 
   // toowl: count the registry's tools the way the site does, from ALL_TOOLS only
   const reg = await raw(P.toowl.repo, P.toowl.registry)
@@ -568,6 +570,7 @@ function readmeBlock(D, repos) {
     row([img('section-connect', full, 'Connect')]),
     row(P.connect.slice(0, 4).map((c, i) => a(c.url, img(`connect-${i + 1}`, quarter, c.label)))),
     row(P.connect.slice(4, 8).map((c, i) => a(c.url, img(`connect-${i + 5}`, quarter, c.label)))),
+    `<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/${P.login}/${P.login}/output/github-snake-dark.svg">\n  <img src="https://raw.githubusercontent.com/${P.login}/${P.login}/output/github-snake.svg" alt="Contribution snake" width="100%">\n</picture>`,
     `<p align="center"><sub>Cards drawn by <a href="scripts/build.mjs">scripts/build.mjs</a> and refreshed daily by GitHub Actions · last run ${new Date(D.generated).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })} · <a href="https://chalidade.github.io">portfolio</a> · <a href="https://chalidade.github.io/llms.txt">llms.txt</a></sub></p>`,
   ].join('\n\n')
 }
