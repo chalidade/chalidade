@@ -208,5 +208,9 @@
       "url": "https://chalidade.link"
     }
   ],
-  "hideRepos": []
+  "hideRepos": [
+    "toowl-legacy",
+    "saling-jaga-com-redirect",
+    "Pulau-aru"
+  ]
 }
