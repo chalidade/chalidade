@@ -33,8 +33,8 @@
 
 <p align="center">
 <a href="https://github.com/chalidade/covatom-play"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/repo-4.svg" width="32.6%" alt="covatom-play"></a>
-<a href="https://github.com/chalidade/toowl-legacy"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/repo-5.svg" width="32.6%" alt="toowl-legacy"></a>
-<a href="https://github.com/chalidade/saling-jaga-com-redirect"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/repo-6.svg" width="32.6%" alt="saling-jaga-com-redirect"></a>
+<a href="https://github.com/chalidade/devlog"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/repo-5.svg" width="32.6%" alt="devlog"></a>
+<a href="https://github.com/chalidade/chalidade.github.io"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/repo-6.svg" width="32.6%" alt="chalidade.github.io"></a>
 </p>
 
 <p align="center">
