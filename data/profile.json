@@ -1,0 +1,211 @@
+{
+  "login": "chalidade",
+  "name": [
+    "Chalid",
+    "Ade Rahman"
+  ],
+  "title": "Senior Frontend Engineer",
+  "tagline": "React, Next.js and TypeScript for global teams. Founder of Covatom.",
+  "roles": [
+    "Technical lead · The KPI Institute",
+    "Founder · Covatom"
+  ],
+  "location": "East Java, Indonesia · GMT+7",
+  "site": "chalidade.github.io",
+  "email": "chalidade@gmail.com",
+  "film": "https://chalidade.github.io/#intro",
+  "work": {
+    "account": "chalidade-kpi",
+    "mergedPrs": "2,500+",
+    "lastYear": "2,675",
+    "years": [
+      {
+        "year": 2021,
+        "n": 941
+      },
+      {
+        "year": 2022,
+        "n": 667
+      },
+      {
+        "year": 2023,
+        "n": 1383
+      },
+      {
+        "year": 2024,
+        "n": 938
+      },
+      {
+        "year": 2025,
+        "n": 1207
+      }
+    ],
+    "note": "5,100+ contributions 2021 – 2025 in private enterprise repos"
+  },
+  "covatom": {
+    "url": "https://covatom.com",
+    "play": "https://play.google.com/store/apps/details?id=com.saling_jaga.app",
+    "appstore": "https://apps.apple.com/us/app/covatom-offline-communication/id6838976163",
+    "prs": 235,
+    "since": "Oct 2026",
+    "threadsViews": "2M+",
+    "downloadsWeekOne": "4,000+",
+    "chips": [
+      "Wi‑Fi Aware",
+      "Bluetooth mesh",
+      "Nostr",
+      "AES‑256‑GCM"
+    ]
+  },
+  "toowl": {
+    "url": "https://lab.covatom.com",
+    "repo": "chalidade/tools",
+    "registry": "src/tools/registry.ts",
+    "guidesDir": "content/guides",
+    "stores": [
+      "App Store",
+      "WordPress.org",
+      "npm"
+    ]
+  },
+  "devlog": {
+    "repo": "chalidade/devlog",
+    "dir": "entries",
+    "site": "https://chalidade.github.io/log/"
+  },
+  "experience": [
+    {
+      "role": "IT Project Manager",
+      "note": "hands-on technical lead",
+      "org": "The KPI Institute · remote",
+      "when": "Nov 2025 – now"
+    },
+    {
+      "role": "Software Developer",
+      "note": "Lerero LMS and marketplace",
+      "org": "The KPI Institute",
+      "when": "2020 – 2025"
+    },
+    {
+      "role": "Full Stack Developer",
+      "note": "contract",
+      "org": "theOrigo · Hong Kong, remote",
+      "when": "2021"
+    },
+    {
+      "role": "Full Stack Developer",
+      "note": "port operations for Pelindo II",
+      "org": "PT EDI Indonesia · Jakarta",
+      "when": "2019 – 2021"
+    },
+    {
+      "role": "Freelance full-stack",
+      "note": "Jasa Marga, Pertamina, Semen Gresik",
+      "org": "10+ apps",
+      "when": "2018 – 2021"
+    }
+  ],
+  "education": [
+    {
+      "school": "EEPIS / PENS, Surabaya",
+      "degree": "Telecommunication Engineering",
+      "when": "2016 – 2019"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "React Basics",
+      "by": "Meta"
+    },
+    {
+      "name": "Programming with JavaScript",
+      "by": "Meta"
+    },
+    {
+      "name": "HTML and CSS in Depth",
+      "by": "Meta"
+    },
+    {
+      "name": "Version Control",
+      "by": "Meta"
+    },
+    {
+      "name": "Front-End UI Frameworks: Bootstrap 4",
+      "by": "HKUST"
+    }
+  ],
+  "speaking": [
+    {
+      "name": "Speaker · Surviving and Thriving",
+      "by": "Webinar 3.0 · 2024"
+    },
+    {
+      "name": "Mentor · Full Stack Bootcamp",
+      "by": "Peduli Digital · 2021"
+    }
+  ],
+  "stack": [
+    {
+      "label": "Build",
+      "icons": "react,nextjs,ts,js,tailwind,redux,vite,html,css"
+    },
+    {
+      "label": "Ship",
+      "icons": "androidstudio,java,swift,nodejs,php,laravel,wordpress,postgres,mysql,supabase,wasm"
+    },
+    {
+      "label": "Tools",
+      "icons": "jest,githubactions,docker,vercel,cloudflare,aws,linux,git,github,vscode,figma,postman"
+    }
+  ],
+  "connect": [
+    {
+      "key": "portfolio",
+      "label": "Portfolio",
+      "handle": "chalidade.github.io",
+      "url": "https://chalidade.github.io"
+    },
+    {
+      "key": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/chalidaderahman",
+      "url": "https://www.linkedin.com/in/chalidaderahman/"
+    },
+    {
+      "key": "threads",
+      "label": "Threads",
+      "handle": "@chalidade",
+      "url": "https://www.threads.net/@chalidade"
+    },
+    {
+      "key": "email",
+      "label": "Email",
+      "handle": "chalidade@gmail.com",
+      "url": "mailto:chalidade@gmail.com"
+    },
+    {
+      "key": "devlog",
+      "label": "Devlog",
+      "handle": "log · github.io",
+      "url": "https://github.com/chalidade/devlog"
+    },
+    {
+      "key": "medium",
+      "label": "Medium",
+      "handle": "@chalidade",
+      "url": "https://chalidade.medium.com/"
+    },
+    {
+      "key": "covatom",
+      "label": "Covatom",
+      "handle": "covatom.com",
+      "url": "https://covatom.com"
+    },
+    {
+      "key": "link",
+      "label": "Links",
+      "handle": "chalidade.link",
+      "url": "https://chalidade.link"
+    }
+  ]
+}

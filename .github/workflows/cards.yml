@@ -1,0 +1,69 @@
+name: Cards
+
+# Redraws the profile cards (scripts/build.mjs) and the contribution snake,
+# and publishes both to the `output` branch, which README.md points at.
+
+on:
+  schedule:
+    - cron: "17 23 * * *" # 06:17 WIB
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/**
+      - data/**
+      - fonts/**
+      - avatar.jpg
+      - covatom.png
+      - .github/workflows/cards.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cards
+  cancel-in-progress: true
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Draw the cards
+        run: node scripts/build.mjs --out dist/cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Draw the snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          jekyll: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # The card links in README.md follow the data (newest repos, newest
+      # entries). Commit as the Actions bot so it never paints my graph.
+      - name: Update README links
+        run: |
+          if git diff --quiet README.md; then echo "README unchanged"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "cards: refresh README links [skip ci]"
+          git push
