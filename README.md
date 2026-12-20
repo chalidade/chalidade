@@ -120,11 +120,11 @@ chalidade@gmail.com · [chalidade.github.io](https://chalidade.github.io) · [ch
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=chalidade&show_icons=true&hide_border=true&theme=github_dark&title_color=1677FF&icon_color=1677FF&hide_title=true&hide=issues,contribs">
-  <img src="https://github-readme-stats.vercel.app/api?username=chalidade&show_icons=true&hide_border=true&title_color=1677FF&icon_color=1677FF&hide_title=true&hide=issues,contribs" alt="GitHub stats" height="165">
+  <img src="https://github-readme-stats.vercel.app/api?username=chalidade&show_icons=true&hide_border=true&title_color=1677FF&icon_color=1677FF&hide_title=true&hide=issues,contribs" alt="GitHub stats">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=chalidade&layout=compact&hide_border=true&theme=github_dark&title_color=1677FF&langs_count=8">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chalidade&layout=compact&hide_border=true&title_color=1677FF&langs_count=8" alt="Top languages" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chalidade&layout=compact&hide_border=true&title_color=1677FF&langs_count=8" alt="Top languages">
 </picture>
 
 <picture>
