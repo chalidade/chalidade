@@ -26,15 +26,15 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/chalidade/saling-jaga-site"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/repo-1.svg" width="32.6%" alt="saling-jaga-site"></a>
-<a href="https://github.com/chalidade/tools"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/repo-2.svg" width="32.6%" alt="tools"></a>
-<a href="https://github.com/chalidade/front-end-training"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/repo-3.svg" width="32.6%" alt="front-end-training"></a>
+<a href="https://github.com/chalidade/tools"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/repo-1.svg" width="32.6%" alt="tools"></a>
+<a href="https://github.com/chalidade/vigenco"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/repo-2.svg" width="32.6%" alt="vigenco"></a>
+<a href="https://github.com/chalidade/devlog"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/repo-3.svg" width="32.6%" alt="devlog"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/chalidade/covatom-play"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/repo-4.svg" width="32.6%" alt="covatom-play"></a>
-<a href="https://github.com/chalidade/devlog"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/repo-5.svg" width="32.6%" alt="devlog"></a>
-<a href="https://github.com/chalidade/chalidade.github.io"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/repo-6.svg" width="32.6%" alt="chalidade.github.io"></a>
+<a href="https://github.com/chalidade/chalidade.github.io"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/repo-4.svg" width="32.6%" alt="chalidade.github.io"></a>
+<a href="https://github.com/chalidade/weeknoo"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/repo-5.svg" width="32.6%" alt="weeknoo"></a>
+<a href="https://github.com/chalidade/kitaberkembang"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/repo-6.svg" width="32.6%" alt="kitaberkembang"></a>
 </p>
 
 <p align="center">
@@ -42,9 +42,9 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/chalidade/devlog/blob/main/entries/2026-12-01-toowl-on-wordpress-org.md"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/writing-1.svg" width="32.6%" alt="toowl Is on WordPress.org"></a>
-<a href="https://github.com/chalidade/devlog/blob/main/entries/2026-12-01-toowl-on-the-app-store.md"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/writing-2.svg" width="32.6%" alt="toowl Is on the App Store"></a>
-<a href="https://github.com/chalidade/devlog/blob/main/entries/2026-11-28-toowl-on-device-ai-tools.md"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/writing-3.svg" width="32.6%" alt="toowl: Four AI Tools That Run on the Device"></a>
+<a href="https://github.com/chalidade/devlog"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/writing-1.svg" width="32.6%" alt="toowl Is on WordPress.org"></a>
+<a href="https://github.com/chalidade/devlog"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/writing-2.svg" width="32.6%" alt="toowl on the App Store"></a>
+<a href="https://github.com/chalidade/devlog"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/writing-3.svg" width="32.6%" alt="On-device AI tools in toowl: vocal remover, transcription, upscaling"></a>
 </p>
 
 <p align="center">

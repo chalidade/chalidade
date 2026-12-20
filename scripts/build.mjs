@@ -272,14 +272,14 @@ function statRow(cols, y, fill, add) {
   }
 }
 function heroCard() {
-  const w = 840, h = 330
+  const w = 840, h = 352
   let s = ''
   s += rings(760, 60, C.lime, 5, 70, 40, 0.12)
-  s += `<circle cx="690" cy="205" r="150" fill="${C.navy2}"/>`
+  s += `<circle cx="690" cy="214" r="150" fill="${C.navy2}"/>`
   // avatar in a lime ring
-  s += `<defs><clipPath id="av"><circle cx="690" cy="205" r="92"/></clipPath></defs>`
-  s += `<circle cx="690" cy="205" r="100" fill="none" stroke="${C.lime}" stroke-width="3"/>`
-  s += `<image href="data:image/jpeg;base64,${AVATAR}" x="598" y="113" width="184" height="184" clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>`
+  s += `<defs><clipPath id="av"><circle cx="690" cy="214" r="92"/></clipPath></defs>`
+  s += `<circle cx="690" cy="214" r="100" fill="none" stroke="${C.lime}" stroke-width="3"/>`
+  s += `<image href="data:image/jpeg;base64,${AVATAR}" x="598" y="122" width="184" height="184" clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>`
   s += label(40, 46, `github.com/${P.login}`, C.lime)
   s += text(38, 118, P.name[0], { size: 64, weight: 800, fill: C.white, ls: -2.5 })
   s += text(38, 182, P.name[1], { size: 64, weight: 800, fill: C.lime, ls: -2.5 })
@@ -296,7 +296,7 @@ function heroCard() {
 }
 
 function workCard() {
-  const w = 412, h = 300, W = P.work
+  const w = 412, h = 316, W = P.work
   let s = rings(380, 40, C.white, 4, 50, 30, 0.12)
   s += label(28, 38, `work account · since 2021`, C.white, { op: 0.75 })
   s += text(26, 112, W.mergedPrs, { size: 68, weight: 800, fill: C.white, ls: -3 })
@@ -317,7 +317,7 @@ function workCard() {
 }
 
 function streakCard(D) {
-  const w = 412, h = 300
+  const w = 412, h = 316
   const st = streakOf(D.days)
   let s = label(28, 38, 'public account · last 12 months', C.mute)
   // (ring sits top right, under the account label)
@@ -349,7 +349,7 @@ function streakCard(D) {
 }
 
 function covatomCard() {
-  const w = 412, h = 330, V = P.covatom
+  const w = 412, h = 354, V = P.covatom
   let s = `<circle cx="400" cy="330" r="150" fill="${C.navy2}"/>`
   s += `<image href="data:image/png;base64,${COVATOM}" x="28" y="28" width="56" height="56"/>`
   s += text(98, 56, 'Covatom', { size: 30, weight: 800, fill: C.white, ls: -1 })
@@ -374,7 +374,7 @@ function covatomCard() {
 }
 
 function toowlCard(D) {
-  const w = 412, h = 330, T = D.toowl
+  const w = 412, h = 354, T = D.toowl
   let s = rings(390, 300, C.navy, 5, 60, 34, 0.12)
   s += label(28, 38, 'toowl · counted from the registry today', C.navy, { op: 0.7 })
   s += text(26, 128, fmt(T.tools), { size: 96, weight: 800, fill: C.navy, ls: -5 })
@@ -390,7 +390,7 @@ function toowlCard(D) {
 }
 
 function languagesCard(D) {
-  const w = 840, h = 150
+  const w = 840, h = 162
   const langs = languagesOf(D.repos)
   const top = langs[0] || { name: '—', pct: 0 }
   let s = label(28, 38, 'top languages · public repos active in the last 12 months · by bytes', C.mute)
@@ -426,16 +426,22 @@ function sectionCard(name, title, note) {
 }
 
 function repoCards(D) {
+  const bands = [
+    [C.blue, C.white], [C.navy, C.lime], [C.lime, C.navy],
+    [C.navy, C.white], [C.lime, C.navy], [C.blue, C.white],
+  ]
   D.repos.slice(0, 6).forEach((r, i) => {
-    const w = 269, h = 118
-    const color = r.primaryLanguage?.color || C.blue
-    let s = `<rect x="0" y="0" width="6" height="${h}" fill="${color}"/>`
-    s += text(22, 30, dshort(r.pushedAt), { size: 10, weight: 500, fill: C.mute, mono: true, ls: 1 })
-    s += arrow(269 - 26, 26, { ring: C.ink, color: C.ink, r: 12 })
-    s += text(22, 62, fit(r.name, 19, 700, 269 - 44), { size: 19, weight: 700, fill: C.ink, ls: -0.3 })
-    s += text(22, 82, fit(r.description || '', 11.5, 400, 269 - 44), { size: 11.5, weight: 400, fill: C.mute })
+    const w = 269, h = 164
+    const [bg, fg] = bands[i % bands.length]
+    let s = `<defs><clipPath id="b"><rect x="0" y="0" width="${w}" height="76"/></clipPath></defs>`
+    s += `<rect x="0" y="0" width="${w}" height="76" fill="${bg}"/>`
+    s += `<g opacity="0.22" clip-path="url(#b)">${rings(w - 20, 76, fg, 3, 24, 22, 1)}</g>`
+    s += text(22, 58, r.name[0].toUpperCase(), { size: 44, weight: 800, fill: fg, ls: -2 })
+    s += arrow(w - 26, 26, { ring: fg, color: fg, r: 13 })
+    s += text(22, 108, fit(r.name, 18, 700, w - 44), { size: 18, weight: 700, fill: C.ink, ls: -0.3 })
     const meta = [r.primaryLanguage?.name, r.stargazerCount ? `★ ${r.stargazerCount}` : null].filter(Boolean).join(' · ')
-    s += text(22, 102, meta, { size: 11, weight: 500, fill: C.ink, mono: true, op: 0.8 })
+    s += text(22, 132, fit(meta, 11, 500, 150, true), { size: 11, weight: 500, fill: C.ink, mono: true, op: 0.75 })
+    s += text(w - 22, 132, dshort(r.pushedAt), { size: 10, weight: 500, fill: C.mute, mono: true, anchor: 'end', ls: 0.8 })
     card(`repo-${i + 1}`, w, h, C.paper, s)
   })
   return D.repos.slice(0, 6)
@@ -443,7 +449,7 @@ function repoCards(D) {
 
 function writingCards(D) {
   D.writing.slice(0, 3).forEach((e, i) => {
-    const w = 269, h = 150
+    const w = 269, h = 162
     let s = text(22, 30, dshort(e.date), { size: 10, weight: 500, fill: C.blue, mono: true, ls: 1 })
     s += arrow(269 - 26, 26, { r: 12 })
     const lines = wrap(e.title, 17, 700, 269 - 44, 3)
@@ -500,7 +506,7 @@ function educationCard() {
 
 function stackCard(D) {
   const w = 840, rowH = 64
-  const h = 60 + D.stack.length * rowH
+  const h = 72 + D.stack.length * rowH
   let s = label(28, 38, 'tech stack', C.mute)
   s += text(840 - 28, 37, `${D.stack.reduce((a, r) => a + r.n, 0)} tools, daily drivers`, { size: 11, weight: 500, fill: C.mute, mono: true, anchor: 'end' })
   D.stack.forEach((row, i) => {
