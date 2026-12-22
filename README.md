@@ -14,7 +14,7 @@
 
 <p align="center">
 <a href="https://covatom.com"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/covatom.svg" width="49.3%" alt="Covatom: chat, calls and SOS that keep working when the signal is gone"></a>
-<a href="https://lab.covatom.com"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/toowl.svg" width="49.3%" alt="toowl: 350 free tools that run in the browser"></a>
+<a href="https://lab.covatom.com"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/toowl.svg" width="49.3%" alt="toowl: 370 free tools that run in the browser"></a>
 </p>
 
 <p align="center">
@@ -79,5 +79,5 @@
   <img src="https://raw.githubusercontent.com/chalidade/chalidade/output/github-snake.svg" alt="Contribution snake" width="100%">
 </picture>
 
-<p align="center"><sub>Cards drawn by <a href="scripts/build.mjs">scripts/build.mjs</a> and refreshed daily by GitHub Actions · last run 21 Dec 2026 · <a href="https://chalidade.github.io">portfolio</a> · <a href="https://chalidade.github.io/llms.txt">llms.txt</a></sub></p>
+<p align="center"><sub>Cards drawn by <a href="scripts/build.mjs">scripts/build.mjs</a> and refreshed daily by GitHub Actions · last run 22 Dec 2026 · <a href="https://chalidade.github.io">portfolio</a> · <a href="https://chalidade.github.io/llms.txt">llms.txt</a></sub></p>
 <!-- cards:end -->
