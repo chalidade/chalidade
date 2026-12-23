@@ -79,5 +79,5 @@
   <img src="https://raw.githubusercontent.com/chalidade/chalidade/output/github-snake.svg" alt="Contribution snake" width="100%">
 </picture>
 
-<p align="center"><sub>Cards drawn by <a href="scripts/build.mjs">scripts/build.mjs</a> and refreshed daily by GitHub Actions · last run 22 Dec 2026 · <a href="https://chalidade.github.io">portfolio</a> · <a href="https://chalidade.github.io/llms.txt">llms.txt</a></sub></p>
+<p align="center"><sub>Cards drawn by <a href="scripts/build.mjs">scripts/build.mjs</a> and refreshed daily by GitHub Actions · last run 23 Dec 2026 · <a href="https://chalidade.github.io">portfolio</a> · <a href="https://chalidade.github.io/llms.txt">llms.txt</a></sub></p>
 <!-- cards:end -->
