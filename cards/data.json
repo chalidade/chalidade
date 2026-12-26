@@ -1,0 +1,21 @@
+{
+  "generated": "2026-12-26T03:01:47.935Z",
+  "toowl": {
+    "tools": 438,
+    "guides": 73,
+    "prs": 220
+  },
+  "lastYear": {
+    "total": 2119,
+    "commits": 736,
+    "prs": 314,
+    "reviews": 0
+  },
+  "allTime": 3540,
+  "streak": {
+    "current": 70,
+    "best": 70,
+    "active": 90,
+    "pct": 25
+  }
+}
