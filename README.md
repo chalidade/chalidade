@@ -27,8 +27,8 @@
 
 <p align="center">
 <a href="https://github.com/chalidade/saling-jaga-site"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/repo-1.svg" width="32.6%" alt="saling-jaga-site"></a>
-<a href="https://github.com/chalidade/front-end-training"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/repo-2.svg" width="32.6%" alt="front-end-training"></a>
-<a href="https://github.com/chalidade/tools"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/repo-3.svg" width="32.6%" alt="tools"></a>
+<a href="https://github.com/chalidade/tools"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/repo-2.svg" width="32.6%" alt="tools"></a>
+<a href="https://github.com/chalidade/front-end-training"><img src="https://raw.githubusercontent.com/chalidade/chalidade/output/cards/repo-3.svg" width="32.6%" alt="front-end-training"></a>
 </p>
 
 <p align="center">
@@ -79,5 +79,5 @@
   <img src="https://raw.githubusercontent.com/chalidade/chalidade/output/github-snake.svg" alt="Contribution snake" width="100%">
 </picture>
 
-<p align="center"><sub>Cards drawn by <a href="scripts/build.mjs">scripts/build.mjs</a> and refreshed daily by GitHub Actions · last run 27 Dec 2026 · <a href="https://chalidade.github.io">portfolio</a> · <a href="https://chalidade.github.io/llms.txt">llms.txt</a></sub></p>
+<p align="center"><sub>Cards drawn by <a href="scripts/build.mjs">scripts/build.mjs</a> and refreshed daily by GitHub Actions · last run 28 Dec 2026 · <a href="https://chalidade.github.io">portfolio</a> · <a href="https://chalidade.github.io/llms.txt">llms.txt</a></sub></p>
 <!-- cards:end -->
